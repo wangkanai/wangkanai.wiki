@@ -1,5 +1,3 @@
-## Installation
-
 Installation of detection library is now done with a single package reference point.
 
 ```powershell

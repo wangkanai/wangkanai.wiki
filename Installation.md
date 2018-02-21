@@ -14,6 +14,7 @@ PM> install-package Wangkanai.Detection.Browser -pre
 PM> install-package Wangkanai.Detection.Engine -pre   //concept
 PM> install-package Wangkanai.Detection.Platform -pre //concept
 PM> install-package Wangkanai.Detection.Crawler -pre  
+```
 
 ## Configuration
 

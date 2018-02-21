@@ -1,1 +1,11 @@
-Welcome to the Detection wiki!
+Welcome to ASP.NET Core Detection wiki!
+
+ASP.NET Core client web browser detection extension to resolve devices, platforms, engine of the client.
+
+- Installation
+- Global Resolver
+- Device Resolver
+- Browser Resolver
+- Engine Resolver
+- Platform Resolver
+- Crawler Resolver

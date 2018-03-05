@@ -1,4 +1,5 @@
 [Installation](https://github.com/wangkanai/Detection/wiki/Installation)
+
 Resolver
 - [Global](https://github.com/wangkanai/Detection/wiki/Global-Resolver)
 - [Device](https://github.com/wangkanai/Detection/wiki/Device-Resolver)
